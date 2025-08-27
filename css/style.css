@@ -1,0 +1,119 @@
+.menu
+{
+    border: 5px ridge rgb(58, 58, 58);
+    background-color: rgb(230, 230, 230);
+    padding: 0.5rem;
+    margin-top: 8px;
+    display: flex;
+    flex-direction: row;
+}
+.menubtn
+{
+    border: 2px ridge rgb(58, 58, 58);
+    background-color: whitesmoke;
+    padding: 0.5rem;
+    width: 50%;
+    height: 50px;
+    margin: auto;
+    margin-left: 0.5%;
+    margin-right: 0.5%;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    font-size:larger;
+}
+
+.admbtns
+{
+    text-align: right;
+    padding: 8px;
+}
+
+.admbtn1
+{
+    border: 2px ridge rgb(58, 58, 58);
+    background-color: rgb(155, 235, 130);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+    width: 10%;
+    padding: 0.1rem;
+}
+.admbtn2
+{
+    border: 2px ridge rgb(58, 58, 58);
+    background-color: rgb(241, 135, 135);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+    width: 10%;
+    padding: 0.1rem;
+}
+.admbtn3
+{
+    border: 2px ridge rgb(58, 58, 58);
+    background-color: rgb(241, 213, 135);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+    width: 10%;
+    padding: 0.1rem;
+}
+.admbtn4
+{
+    border: 2px ridge rgb(58, 58, 58);
+    background-color: rgb(235, 235, 235);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+    width: 10%;
+    padding: 0.1rem;
+}
+
+td
+{
+    border: 1px solid #dddddd;
+}
+.cnt
+{
+    width: 100%;
+}
+a
+{
+    text-decoration: none;
+    color: black;
+}
+
+.content
+{
+    border: 3px ridge rgb(58, 58, 58);
+    background-color: rgb(230, 230, 230);
+    padding: 0.5rem;
+    margin-top: 8px;
+}
+
+h2
+{
+    margin-top: 10px;
+}
+
+.menubtn:hover
+{
+    background-color: rgb(230, 230, 230);
+}
+.admbtn4:hover
+{
+    background-color: rgb(216, 216, 216);
+}
+.admbtn1:hover
+{
+    background-color: rgb(135, 206, 114);
+}
+.admbtn2:hover
+{
+    background-color: rgb(206, 114, 114);
+}
+.admbtn3:hover
+{
+    background-color: rgb(206, 174, 114);
+}
+
+.hidden {
+    display: none;
+}
